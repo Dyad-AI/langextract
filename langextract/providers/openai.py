@@ -164,7 +164,7 @@ class OpenAILanguageModel(base_model.BaseLanguageModel):  # pylint: disable=too-
 
     # Keep SDK initialization after schema validation so LangExtract reports
     # configuration errors before any client-side transport checks.
-    timeout = 120
+    timeout = 60
     logging.info(f"Initializing OpenAI client with base_url: {self.base_url}, timeout: {timeout}")
     self._client = openai.OpenAI(
         api_key=self.api_key,
